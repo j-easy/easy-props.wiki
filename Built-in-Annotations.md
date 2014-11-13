@@ -124,7 +124,7 @@ Of course, you should have already specified JNDI parameters (context provider, 
 
 # @ManifestProperty
 
-This annotation can be used to inject a header value from a META-INF/MANIFEST.MF file in the annotated field.
+This annotation can be used to inject a header value from a `META-INF/MANIFEST.MF` file in the annotated field.
 
 Attributes of this annotation are described in the following table:
 
@@ -139,7 +139,7 @@ _Example:_
 private String createdByJdk;
 ```
 
-In this example, we are injecting the Created-By header value of the META-INF/MANIFEST.MF file of the jar junit-4.11.jar into the createdByJdk field.
+In this example, we are injecting the `Created-By` header value of the `META-INF/MANIFEST.MF` file of the jar `junit-4.11.jar` into the `createdByJdk` field.
 
 # @MavenProperty
 
