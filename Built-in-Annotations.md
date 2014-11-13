@@ -166,7 +166,7 @@ Note that ADP4J caches maven context loaded from `pom.properties` for further re
 
 # @Properties
 
-This annotation can be declared on a field of type java.util.Properties and allows you to inject all properties of a properties file in that field.
+This annotation can be declared on a field of type `java.util.Properties` and allows you to inject all properties of a properties file in that field.
 
 The annotation have a single attribute that corresponds to the properties file name.
 
