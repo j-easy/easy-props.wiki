@@ -1,8 +1,8 @@
-# Introduction
+### Introduction
 
 ADP4J provides 8 annotations to load configuration properties from a variety of sources. It also allows you to write your own annotations to load properties from a custom location.
 
-# @Property
+### @Property
 
 This annotation can be used to load a property from a java properties file in the classpath.
 
@@ -23,7 +23,7 @@ private String beanName;
 
 In this example, ADP4J will look for the property `bean.name` in the `myProperties.properties` properties file in the classpath and set its value to the `userHome` field.
 
-# @SystemProperty
+### @SystemProperty
 
 This annotation allows you to inject a property from the system properties passed to your java program at JVM startup using the -D prefix.
 
@@ -42,7 +42,7 @@ private String userHome;
 
 In this example, ADP4J will look for the system property `user.home` and set its value to the `userHome` field.
 
-# @I18NProperty
+### @I18NProperty
 
 This annotation allows you to inject a property from a java resource bundle for a specified locale.
 
@@ -68,7 +68,7 @@ In this example, ADP4J will look for the property `my.message` in the resource b
 
 Note that this annotation is not suited to applications where the locale may change during the application lifetime. This is because java annotation attributes can only have constant values.
 
-# @DBProperty
+### @DBProperty
 
 This annotation can be used to load properties from a database.
 
@@ -106,7 +106,7 @@ In this example, if we use the previous configuration file, ADP4J will look for 
 
 Note that ADP4J caches properties loaded from a database for further reuse. If you have more than one field annotated with `@DBProperty` with the same database configuration, ADP4J will connect only once the the specified database.
 
-# @JNDIProperty
+### @JNDIProperty
 
 This annotation can be declared on a field to inject a property or an object from a JNDI context.
 
@@ -122,7 +122,7 @@ In this example, ADP4J will look for an object named `jdbc/dataSource` in JNDI c
 
 Of course, you should have already specified JNDI parameters (context provider, factory, etc) via system properties or a properties file `jndi.properties` in the classpath (standard JNDI configuration).
 
-# @ManifestProperty
+### @ManifestProperty
 
 This annotation can be used to inject a header value from a `META-INF/MANIFEST.MF` file in the annotated field.
 
@@ -141,7 +141,7 @@ private String createdByJdk;
 
 In this example, we are injecting the `Created-By` header value of the `META-INF/MANIFEST.MF` file of the jar `junit-4.11.jar` into the `createdByJdk` field.
 
-# @MavenProperty
+### @MavenProperty
 
 This annotation can be used to load and inject maven properties into java objects. A typical usage of this annotation is to know the application version at runtime.
 
@@ -164,7 +164,7 @@ In this example, we are injecting the current version number of the `commons-bea
 
 Note that ADP4J caches maven context loaded from `pom.properties` for further reuse.
 
-# @Properties
+### @Properties
 
 This annotation can be declared on a field of type `java.util.Properties` and allows you to inject all properties of a properties file in that field.
 
