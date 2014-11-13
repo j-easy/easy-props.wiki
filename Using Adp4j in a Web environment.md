@@ -4,7 +4,7 @@ Usually, web frameworks provide initialization methods in components lifecycle, 
 
 This section will show how to use ADP4J to inject properties in several web frameworks components.
 
-# Injecting properties in a Servlet
+### Injecting properties in a Servlet
 
 The servlet API provides an initialization method `init` that is called when a servlet is first initialized by the container. This is a good place to call ADP4J code to inject properties in the servlet instance variables.
 
@@ -33,7 +33,7 @@ public class MyServlet extends HttpServlet {
 
 In this example, ADP4J will inject the System property `user.home` in the `userHome` field when the servlet `MyServlet` is first initialized by the container.
 
-# Injecting properties in a Struts Action
+### Injecting properties in a Struts Action
 
 Struts 2 provides an initialization hook for actions through the [Preparable](http://struts.apache.org/release/2.1.x/struts2-core/apidocs/com/opensymphony/xwork2/Preparable.html) interface.
 
@@ -63,7 +63,7 @@ public class MyAction extends ActionSupport implements Preparable {
 
 Note that the `prepare` interceptor should be enabled, as mentioned in Struts documentation [here](http://struts.apache.org/release/2.1.x/docs/prepare-interceptor.html).
 
-# Injecting properties in a Tapestry Page
+### Injecting properties in a Tapestry Page
 
 Tapestry 5 provides an initialization hook for pages through the [Activate](http://tapestry.apache.org/current/apidocs/org/apache/tapestry5/EventConstants.html#ACTIVATE) event.
 
