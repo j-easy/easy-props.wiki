@@ -15,9 +15,9 @@ The idea behind ADP4J is to implement the **Inversion Of Control** principle : I
 
 Let's see an example. Suppose you have a java object of type `Bean` which should be configured with:
 
-An Integer property `threshold` from a system property passed to the JVM with -Dthreshold=100
+* An Integer property `threshold` from a system property passed to the JVM with -Dthreshold=100
 
-A String property `bean.name` from a properties file named `myProperties.properties`
+* A String property `bean.name` from a properties file named `myProperties.properties`
 
 To load these properties in your `Bean` object using ADP4J, you annotate fields to declare needed configuration properties as follows:
 
