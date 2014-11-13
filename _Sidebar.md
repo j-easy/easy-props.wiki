@@ -5,4 +5,4 @@
 * Documentation
   * [[Built-in annotations|built-in-annotations]]
   * [[Custom annotations|custom-annotations]]
-  * [[Using adp4j in a web environment|adp4j-in-webapps]]
+  * [[Using adp4j in a web environment|using adp4j in a web environment]]
