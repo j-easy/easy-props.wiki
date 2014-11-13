@@ -12,11 +12,11 @@ Please follow these instructions :
 
 `$>mvn package`
 
-The core ADP4J jar `adp4j-1.0.1.jar` will be generated in the `target` folder
+The core ADP4J jar `adp4j-1.0.0.jar` will be generated in the `target` folder
 
 # Use ADP4J
 
-ADP4J is a single jar file with no dependencies. You have to add the jar file `adp4j-1.0.1.jar` to your application's classpath.
+ADP4J is a single jar file with no dependencies. You have to add the jar file `adp4j-1.0.0.jar` to your application's classpath.
 
 If you use maven, you should add the following dependency to your pom.xml :
 
@@ -24,6 +24,6 @@ If you use maven, you should add the following dependency to your pom.xml :
 <dependency>
     <groupId>io.github.benas</groupId>
     <artifactId>adp4j</artifactId>
-    <version>1.0.1</version>
+    <version>1.0.0</version>
 </dependency>
 ```
