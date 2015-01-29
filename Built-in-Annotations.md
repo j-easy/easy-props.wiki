@@ -21,13 +21,13 @@ _Example:_
 private String beanName;
 ```
 
-In this example, Projector will look for the property `bean.name` in the `myProperties.properties` properties file in the classpath and set its value to the `userHome` field.
+In this example, Projector will look for the property `bean.name` in the `myProperties.properties` properties file in the classpath and set its value to the `beanName` field.
 
 ### @SystemProperty
 
 This annotation allows you to inject a property from the system properties passed to your java program at JVM startup using the -D prefix.
 
-The `@SystemProperty` annotation has the following attributes :
+The `@SystemProperty` annotation has the following attributes:
 
 | Attribute   | Type     | Required | Description                                     |
 |:----------- |:--------:|:--------:|:------------------------------------------------|
@@ -66,7 +66,7 @@ private String message;
 
 In this example, Projector will look for the property `my.message` in the resource bundle `i18n/messages.properties` in the classpath and set its value to the `message` field.
 
-Note that this annotation is not suited to applications where the locale may change during the application lifetime. This is because java annotation attributes can only have constant values.
+Note that this annotation is not suited to applications where the locale may change during the application lifetime. This is not a limitation of Projector but it is related to the fact that java annotation attributes can only have constant values.
 
 ### @DBProperty
 
@@ -92,7 +92,7 @@ db.table.keyColumn=key
 db.table.valueColumn=value
 ```
 
-Properties `db.driver`, `db.url`, `db.user`, `db.password` and `db.schema` are self explanatory : Projector will use these parameters to connect to the database.
+Properties `db.driver`, `db.url`, `db.user`, `db.password` and `db.schema` are self explanatory: Projector will use these parameters to connect to the database.
 
 `db.table` specifies the table containing keys (in `db.table.keyColumn` column) and values (in `db.table.valueColumn` column).
 
@@ -104,7 +104,7 @@ private String name;
 
 In this example, if we use the previous configuration file, Projector will look for the key `bean.name` in the key column of the `ApplicationProperties` table defined in `test` database and set its value to the `name` field.
 
-Note that Projector caches properties loaded from a database for further reuse. If you have more than one field annotated with `@DBProperty` with the same database configuration, Projector will connect only once the the specified database.
+Note that Projector **caches** properties loaded from a database for further reuse. If you have more than one field annotated with `@DBProperty` with the same database configuration, Projector will connect **only once** the the specified database.
 
 ### @JNDIProperty
 
@@ -135,15 +135,18 @@ Attributes of this annotation are described in the following table:
 
 _Example:_
 ```java
-@ManifestProperty(jar = "junit-4.11.jar", header = "Created-By")
-private String createdByJdk;
+@ManifestProperty(jar = "junit.jar", header = "Created-By")
+private String createdBy;
 ```
 
-In this example, we are injecting the `Created-By` header value of the `META-INF/MANIFEST.MF` file of the jar `junit-4.11.jar` into the `createdByJdk` field.
+In this example, we are injecting the `Created-By` header value of the `META-INF/MANIFEST.MF` file of the jar `junit.jar` into the `createdBy` field.
+
+You may ask for a use case of such an annotation. Actually, this can be useful if you like to create 
+a dashboard which lists your application's dependencies versions at runtime.
 
 ### @MavenProperty
 
-This annotation can be used to load and inject maven properties into java objects. A typical usage of this annotation is to know the application version at runtime.
+This annotation can be used to load and inject maven properties into java objects. A typical usage of this annotation is to know the application version at runtime (a bit like `@ManifestProperty`).
 
 Attributes of this annotation are described in the following table:
 
