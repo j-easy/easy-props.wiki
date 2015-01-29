@@ -13,7 +13,7 @@ Usually, we write a lot of boilerplate code to load these properties into object
 
 The idea behind Projector is to implement the **Inversion Of Control** principle : Instead of having objects looking actively for configuration properties, these objects simply declare configuration properties they need and these properties will be provided to them by a tool, Projector for instance!
 
-Suppose you have a Java object of type `Bean` which should be configured with:
+Let's see an example. Suppose you have a Java object of type `Bean` which should be configured with:
 
 * An Integer property `threshold` from a system property passed to the JVM with -Dthreshold=100
 
