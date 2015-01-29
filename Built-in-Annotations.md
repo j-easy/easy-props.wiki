@@ -1,12 +1,12 @@
 ### Introduction
 
-ADP4J provides 8 annotations to load configuration properties from a variety of sources. It also allows you to write your own annotations to load properties from a custom location.
+Projector provides 8 annotations to load configuration properties from a variety of sources. It also allows you to write your own annotations to load properties from a custom location.
 
 ### @Property
 
 This annotation can be used to load a property from a java properties file in the classpath.
 
-The annotation can be declared on a field to tell ADP4J to inject the specified key value from the properties file into the annotated field.
+The annotation can be declared on a field to tell Projector to inject the specified key value from the properties file into the annotated field.
 
 Attributes of this annotation are described in the following table:
 
@@ -21,7 +21,7 @@ _Example:_
 private String beanName;
 ```
 
-In this example, ADP4J will look for the property `bean.name` in the `myProperties.properties` properties file in the classpath and set its value to the `userHome` field.
+In this example, Projector will look for the property `bean.name` in the `myProperties.properties` properties file in the classpath and set its value to the `userHome` field.
 
 ### @SystemProperty
 
@@ -40,13 +40,13 @@ _Example:_
 private String userHome;
 ```
 
-In this example, ADP4J will look for the system property `user.home` and set its value to the `userHome` field.
+In this example, Projector will look for the system property `user.home` and set its value to the `userHome` field.
 
 ### @I18NProperty
 
 This annotation allows you to inject a property from a java resource bundle for a specified locale.
 
-The annotation can be declared on a field to tell ADP4J to inject the specified key value from the resource bundle into the annotated field.
+The annotation can be declared on a field to tell Projector to inject the specified key value from the resource bundle into the annotated field.
 
 Attributes of this annotation are described in the following table:
 
@@ -64,7 +64,7 @@ _Example:_
 private String message;
 ```
 
-In this example, ADP4J will look for the property `my.message` in the resource bundle `i18n/messages.properties` in the classpath and set its value to the `message` field.
+In this example, Projector will look for the property `my.message` in the resource bundle `i18n/messages.properties` in the classpath and set its value to the `message` field.
 
 Note that this annotation is not suited to applications where the locale may change during the application lifetime. This is because java annotation attributes can only have constant values.
 
@@ -92,7 +92,7 @@ db.table.keyColumn=key
 db.table.valueColumn=value
 ```
 
-Properties `db.driver`, `db.url`, `db.user`, `db.password` and `db.schema` are self explanatory : ADP4J will use these parameters to connect to the database.
+Properties `db.driver`, `db.url`, `db.user`, `db.password` and `db.schema` are self explanatory : Projector will use these parameters to connect to the database.
 
 `db.table` specifies the table containing keys (in `db.table.keyColumn` column) and values (in `db.table.valueColumn` column).
 
@@ -102,9 +102,9 @@ _Example:_
 private String name;
 ```
 
-In this example, if we use the previous configuration file, ADP4J will look for the key `bean.name` in the key column of the `ApplicationProperties` table defined in `test` database and set its value to the `name` field.
+In this example, if we use the previous configuration file, Projector will look for the key `bean.name` in the key column of the `ApplicationProperties` table defined in `test` database and set its value to the `name` field.
 
-Note that ADP4J caches properties loaded from a database for further reuse. If you have more than one field annotated with `@DBProperty` with the same database configuration, ADP4J will connect only once the the specified database.
+Note that Projector caches properties loaded from a database for further reuse. If you have more than one field annotated with `@DBProperty` with the same database configuration, Projector will connect only once the the specified database.
 
 ### @JNDIProperty
 
@@ -118,7 +118,7 @@ _Example:_
 private javax.sql.DataSource dataSource;
 ```
 
-In this example, ADP4J will look for an object named `jdbc/dataSource` in JNDI context and inject it in `dataSource` field.
+In this example, Projector will look for an object named `jdbc/dataSource` in JNDI context and inject it in `dataSource` field.
 
 Of course, you should have already specified JNDI parameters (context provider, factory, etc) via system properties or a properties file `jndi.properties` in the classpath (standard JNDI configuration).
 
@@ -162,7 +162,7 @@ private String pomVersion;
 
 In this example, we are injecting the current version number of the `commons-beanutils` dependency into the `pomVersion` field.
 
-Note that ADP4J caches maven context loaded from `pom.properties` for further reuse.
+Note that Projector caches maven context loaded from `pom.properties` for further reuse.
 
 ### @Properties
 
@@ -176,5 +176,5 @@ _Example:_
 private java.util.Properties myProperties;
 ```
 
-In this example, ADP4J will populate the `myProperties` field with properties from the file `myProperties.properties`.
+In this example, Projector will populate the `myProperties` field with properties from the file `myProperties.properties`.
 
