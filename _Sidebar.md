@@ -5,4 +5,4 @@
 * Documentation
   * [[Built-in annotations|built-in-annotations]]
   * [[Custom annotations|custom-annotations]]
-  * [[Using Projector in a web environment|using adp4j in a web environment]]
+  * [[Using Projector in a web environment|using Projector in a web environment]]
