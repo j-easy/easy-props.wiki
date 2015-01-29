@@ -1,4 +1,4 @@
-Using Projector to inject properties in web components is straightforward. Like any other object, all you need is to annotate your instance variable with Projector annotations and provide a setter for this variable.
+Using Projector to inject properties in web components is straight forward. Like any other object, all you need to do is to annotate your instance variable with Projector's annotations and provide a setter for this variable.
 
 Usually, web frameworks provide initialization methods in components lifecycle, you can call Projector code inside these methods.
 
@@ -81,7 +81,7 @@ public class MyPage {
         try {
             propertiesInjector.injectProperties(this);
         } catch (Exception e) {
-    System.err.println("Unable to inject properties in page MyPage !");
+            System.err.println("Unable to inject properties in page MyPage !");
         }
     }
 
