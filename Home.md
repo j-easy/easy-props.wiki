@@ -1,6 +1,6 @@
-# What is @dp4j?
+# What is Projector ?
 
-Annotation Driven Properties For Java is a library that allows you to inject configuration properties in your objects in a declarative way using annotations.
+Projector is a library that allows you to inject configuration properties in your objects in a declarative way using annotations.
 
 Configuration properties can be loaded from a variety of sources:
 
@@ -11,7 +11,7 @@ Configuration properties can be loaded from a variety of sources:
 
 Usually, we write a lot of boilerplate code to load these properties into objects, convert them to typed values, etc.
 
-The idea behind ADP4J is to implement the **Inversion Of Control** principle : Instead of having objects looking actively for configuration properties, these objects simply declare configuration properties they need and these properties will be provided to them by a tool, ADP4J for instance!
+The idea behind Projector is to implement the **Inversion Of Control** principle : Instead of having objects looking actively for configuration properties, these objects simply declare configuration properties they need and these properties will be provided to them by a tool, Projector for instance!
 
 Let's see an example. Suppose you have a java object of type `Bean` which should be configured with:
 
@@ -35,22 +35,22 @@ public class Bean {
 }
 ```
 
-and instructs ADP4J to inject these configuration properties in the annotated fields :
+and instructs Projector to inject these configuration properties in the annotated fields :
 
 ```java
 //Instantiate your object
 Bean bean = new Bean();
 
-//Instantiate ADP4J properties injector
+//Instantiate Projector properties injector
 PropertiesInjector propertiesInjector = new PropertiesInjectorBuilder().build();
 
 //Inject properties in your object
 propertiesInjector.injectProperties(bean);
 ```
 
-That it! ADP4J will introspect the Bean type instance looking for fields annotated with @Property and @SystemProperty, convert each property value to the field type and inject that value into the annotated field.
+That's it! Projector will introspect the `Bean` type instance looking for fields annotated with `@Property` and `@SystemProperty`, convert each property value to the field type and inject that value into the annotated field.
 
-Without ADP4J, you would write something like this :
+Without Projector , you would write something like this :
 
 ```java
 public class Bean {
@@ -93,6 +93,6 @@ public class Bean {
 }
 ```
 
-As you can see, a lot of plumbing code is written to load two properties, convert them to the right type, etc.
+As you can see, a lot of boilerplate code is written to load two properties, convert them to the right type, etc.
 
-ADP4J handles all this plumbing for you, which makes your code cleaner, more readable and maintainable.
+Projector handles all this boilerplate code for you, which makes your code cleaner, more readable and maintainable.
