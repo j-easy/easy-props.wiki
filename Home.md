@@ -13,13 +13,13 @@ Usually, we write a lot of boilerplate code to load these properties into object
 
 The idea behind Projector is to implement the **Inversion Of Control** principle : Instead of having objects looking actively for configuration properties, these objects simply declare configuration properties they need and these properties will be provided to them by a tool, Projector for instance!
 
-Let's see an example. Suppose you have a java object of type `Bean` which should be configured with:
+Suppose you have a Java object of type `Bean` which should be configured with:
 
 * An Integer property `threshold` from a system property passed to the JVM with -Dthreshold=100
 
 * A String property `bean.name` from a properties file named `myProperties.properties`
 
-To load these properties in your `Bean` object using ADP4J, you annotate fields to declare needed configuration properties as follows:
+To load these properties in your `Bean` object using Projector, you annotate fields to declare needed configuration properties as follows:
 
 ```java
 public class Bean {
@@ -35,22 +35,22 @@ public class Bean {
 }
 ```
 
-and instructs Projector to inject these configuration properties in the annotated fields :
+and instructs Projector to inject these configuration properties in the annotated fields:
 
 ```java
 //Instantiate your object
 Bean bean = new Bean();
 
-//Instantiate Projector properties injector
+//Instantiate Projector
 PropertiesInjector propertiesInjector = new PropertiesInjectorBuilder().build();
 
 //Inject properties in your object
 propertiesInjector.injectProperties(bean);
 ```
 
-That's it! Projector will introspect the `Bean` type instance looking for fields annotated with `@Property` and `@SystemProperty`, convert each property value to the field type and inject that value into the annotated field.
+That's it! Projector will introspect the `Bean` instance looking for fields annotated with `@Property` and `@SystemProperty`, convert each property value to the field's type and inject that value into the annotated field.
 
-Without Projector , you would write something like this :
+**Without** Projector, you would write something like this:
 
 ```java
 public class Bean {
@@ -95,4 +95,4 @@ public class Bean {
 
 As you can see, a lot of boilerplate code is written to load two properties, convert them to the right type, etc.
 
-Projector handles all this boilerplate code for you, which makes your code cleaner, more readable and maintainable.
+Projector takes care of all this boilerplate for you, which makes your code cleaner, more readable and maintainable.
