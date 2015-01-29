@@ -1,12 +1,12 @@
-Using ADP4J to inject properties in web components is straightforward. Like any other object, all you need is to annotate your instance variable with ADP4J annotations and provide a setter for this variable.
+Using Projector to inject properties in web components is straightforward. Like any other object, all you need is to annotate your instance variable with Projector annotations and provide a setter for this variable.
 
-Usually, web frameworks provide initialization methods in components lifecycle, you can call ADP4J code inside these methods.
+Usually, web frameworks provide initialization methods in components lifecycle, you can call Projector code inside these methods.
 
-This section will show how to use ADP4J to inject properties in several web frameworks components.
+This section will show how to use Projector to inject properties in several web frameworks components.
 
 ### Injecting properties in a Servlet
 
-The servlet API provides an initialization method `init` that is called when a servlet is first initialized by the container. This is a good place to call ADP4J code to inject properties in the servlet instance variables.
+The servlet API provides an initialization method `init` that is called when a servlet is first initialized by the container. This is a good place to call Projector code to inject properties in the servlet instance variables.
 
 ```java
 public class MyServlet extends HttpServlet {
@@ -31,7 +31,7 @@ public class MyServlet extends HttpServlet {
 }
 ```
 
-In this example, ADP4J will inject the System property `user.home` in the `userHome` field when the servlet `MyServlet` is first initialized by the container.
+In this example, Projector will inject the System property `user.home` in the `userHome` field when the servlet `MyServlet` is first initialized by the container.
 
 ### Injecting properties in a Struts Action
 
