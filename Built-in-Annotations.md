@@ -130,7 +130,7 @@ Attributes of this annotation are described in the following table:
 
 | Attribute   | Type     | Required | Description                                     |
 |:----------- |:--------:|:--------:|:------------------------------------------------|
-| jar      | String   | no      | The jar file containing the manifest file to load (by default, the jar containing the target object) |
+| jar      | String   | yes      | The jar file containing the manifest file to load   |
 | header   | String   | yes     | The header to load from the specified manifest file |
 
 _Example:_
