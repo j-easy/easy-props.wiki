@@ -1,6 +1,6 @@
-# What is Projector ?
+# What is Easy Properties ?
 
-Projector is a library that allows you to inject configuration properties in your objects in a declarative way using annotations.
+Easy Properties is a library that allows you to inject configuration properties in your objects in a declarative way using annotations.
 
 Configuration properties can be loaded from a variety of sources:
 
@@ -11,15 +11,15 @@ Configuration properties can be loaded from a variety of sources:
 
 Usually, we write a lot of boilerplate code to load these properties into objects, convert them to typed values, etc.
 
-The idea behind Projector is to implement the **Inversion Of Control** principle : Instead of having objects looking actively for configuration properties, these objects simply declare configuration properties they need and these properties will be provided to them by a tool, Projector for instance!
+The idea behind Easy Properties is to implement the **Inversion Of Control** principle : Instead of having objects looking actively for configuration properties, these objects simply declare configuration properties they need and these properties will be provided to them by a tool, Easy Properties for instance!
 
 Let's see an example. Suppose you have a Java object of type `Bean` which should be configured with:
 
-* An Integer property `threshold` from a system property passed to the JVM with -Dthreshold=100
+* An Integer property `threshold` from a system property passed to the JVM with `-Dthreshold=100`
 
 * A String property `bean.name` from a properties file named `myProperties.properties`
 
-To load these properties in your `Bean` object using Projector, you annotate fields to declare needed configuration properties as follows:
+To load these properties in your `Bean` object using Easy Properties, you annotate fields to declare needed configuration properties as follows:
 
 ```java
 public class Bean {
@@ -35,22 +35,26 @@ public class Bean {
 }
 ```
 
-and instructs Projector to inject these configuration properties in the annotated fields:
+and instructs Easy Properties to inject these configuration properties in the annotated fields:
 
 ```java
 //Instantiate your object
 Bean bean = new Bean();
 
-//Instantiate Projector
+//Instantiate a properties injector
 PropertiesInjector propertiesInjector = new PropertiesInjectorBuilder().build();
 
 //Inject properties in your object
 propertiesInjector.injectProperties(bean);
 ```
 
-That's it! Projector will introspect the `Bean` instance looking for fields annotated with `@Property` and `@SystemProperty`, convert each property value to the field's type and inject that value into the annotated field.
+That's it! Easy Properties will:
 
-**Without** Projector, you would write something like this:
+* introspect the `Bean` instance looking for fields annotated with `@Property` and `@SystemProperty`
+* convert each property value to the field's type
+* and inject that value into the annotated field.
+
+**Without** Easy Properties, you would write something like this:
 
 ```java
 public class Bean {
@@ -93,6 +97,6 @@ public class Bean {
 }
 ```
 
-As you can see, a lot of boilerplate code is written to load two properties, convert them to the right type, etc.
+As you can see, a lot of boilerplate code is written to load two properties, convert them to the target field type, etc.
 
-Projector takes care of all this boilerplate for you, which makes your code cleaner, more readable and maintainable.
+Easy Properties takes care of all this boilerplate for you, which makes your code cleaner, more readable and maintainable.

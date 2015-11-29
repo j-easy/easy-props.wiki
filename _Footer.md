@@ -1,1 +1,1 @@
-Projector is created by [Mahmoud Ben Hassine](http://www.mahmoud-benhassine.fr) and the [awesome contributors](https://github.com/benas/projector#awesome-contributors)
+Projector is created by [Mahmoud Ben Hassine](http://benas.github.io) and the [awesome contributors](https://github.com/benas/easy-properties#awesome-contributors)
