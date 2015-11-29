@@ -1,6 +1,6 @@
 ### Prerequisite
 
-Easy Properties requires a Java 1.5+ runtime.
+Easy Properties requires a Java 1.7+ runtime.
 
 ### Build instructions
 
