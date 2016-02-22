@@ -8,9 +8,11 @@ To build Easy Properties from sources, you need to have git and maven installed 
 
 Please follow these instructions :
 
-`$>git clone https://github.com/benas/easy-properties.git`
-
-`$>mvn install`
+```
+$>git clone https://github.com/benas/easy-properties.git
+$>cd easy-properties
+$>mvn install
+```
 
 The core Easy Properties jar file `easy-properties-1.2.0.jar` will be generated in the `target` folder
 
