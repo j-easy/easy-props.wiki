@@ -41,11 +41,8 @@ and instructs Easy Properties to inject these configuration properties in the an
 //Instantiate your object
 Bean bean = new Bean();
 
-//Instantiate a properties injector
-PropertiesInjector propertiesInjector = new PropertiesInjectorBuilder().build();
-
-//Inject properties in your object
-propertiesInjector.injectProperties(bean);
+//Create a PropertiesInjector and inject properties in your object
+aNewPropertiesInjector().injectProperties(bean);
 ```
 
 That's it! Easy Properties will:
