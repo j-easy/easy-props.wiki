@@ -14,8 +14,6 @@ $>cd easy-properties
 $>mvn install
 ```
 
-The core Easy Properties jar file `easy-properties-1.2.0.jar` will be generated in the `target` folder
-
 ### How to use Easy Properties
 
 Easy Properties is a single jar file with no dependencies. You have to add the jar file `easy-properties-1.2.0.jar` to your application's classpath.
