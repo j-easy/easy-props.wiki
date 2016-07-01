@@ -27,3 +27,14 @@ If you use maven, you should add the following dependency to your `pom.xml`:
     <version>1.2.0</version>
 </dependency>
 ```
+
+### Using snapshot version
+
+In order to use snapshot versions, you need to add the following maven repository in your pom.xml:
+
+```xml
+<repository>
+    <id>ossrh</id>
+    <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+</repository>
+```
