@@ -16,12 +16,7 @@ public class MyServlet extends HttpServlet {
 
     @Override
     public void init() throws ServletException {
-        PropertiesInjector propertiesInjector = new PropertiesInjectorBuilder().build();
-        try {
-            propertiesInjector.injectProperties(this);
-        } catch (Exception e) {
-            System.err.println("Unable to inject properties in servlet MyServlet!");
-        }
+        aNewPropertiesInjector().injectProperties(this);
     }
 
     public void setUserHome(String userHome) {
@@ -46,12 +41,7 @@ public class MyAction extends ActionSupport implements Preparable {
     private String userHome;
 
     public void prepare() throws Exception {
-        PropertiesInjector propertiesInjector = new PropertiesInjectorBuilder().build();
-        try {
-            propertiesInjector.injectProperties(this);
-        } catch (Exception e) {
-            System.err.println("Unable to inject properties in action MyAction!");
-        }
+        aNewPropertiesInjector().injectProperties(this);
     }
 
     public void setUserHome(String userHome) {
@@ -77,12 +67,7 @@ public class MyPage {
 
     @OnEvent(EventConstants.ACTIVATE)
     public void init(){
-        PropertiesInjector propertiesInjector = new PropertiesInjectorBuilder().build();
-        try {
-            propertiesInjector.injectProperties(this);
-        } catch (Exception e) {
-            System.err.println("Unable to inject properties in page MyPage !");
-        }
+        aNewPropertiesInjector().injectProperties(this);
     }
 
     public void setUserHome(String userHome) {
