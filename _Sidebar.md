@@ -10,4 +10,4 @@
   * [[Using Easy Properties in a web environment|using Easy Properties in a web environment]]
 
 * Motivations
-  * [[Comparison with other libraries|comparison-with-other-libraries]]
+  * [[How does Easy Properties compares to others libraries ?|comparison-with-other-libraries]]
