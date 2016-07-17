@@ -23,6 +23,8 @@ private String beanName;
 
 In this example, Easy Properties will look for the property `bean.name` in the `myProperties.properties` properties file in the classpath and set its value to the `beanName` field.
 
+NB: You can use one of resource prefixes "classpath:" or "file:" to load properties from the classpath or the file system.
+
 ### @SystemProperty
 
 This annotation allows you to inject a property from the system properties passed to your java program at JVM startup using the -D prefix.
@@ -167,6 +169,8 @@ In this example, we are injecting the current version number of the `commons-bea
 
 Note that Easy Properties caches maven context loaded from `pom.properties` for further reuse.
 
+NB: You can use one of resource prefixes "classpath:" or "file:" to load properties from the classpath or the file system.
+
 ### @Properties
 
 This annotation can be declared on a field of type `java.util.Properties` and allows you to inject all properties of a properties file in that field.
@@ -180,3 +184,5 @@ private java.util.Properties myProperties;
 ```
 
 In this example, Easy Properties will populate the `myProperties` field with properties from the file `myProperties.properties`.
+
+NB: You can use one of resource prefixes "classpath:" or "file:" to load properties from the classpath or the file system.
