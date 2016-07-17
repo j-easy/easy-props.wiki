@@ -4,7 +4,7 @@ Easy Properties provides 8 annotations to load configuration properties from a v
 
 ### @Property
 
-This annotation can be used to load a property from a java properties file in the classpath.
+This annotation can be used to load a property from a java properties file.
 
 The annotation can be declared on a field to tell Easy Properties to inject the specified key value from the properties file into the annotated field.
 
@@ -50,13 +50,13 @@ The annotation can be declared on a field to tell Easy Properties to inject the 
 
 Attributes of this annotation are described in the following table:
 
-| Attribute   | Type     | Required | Description                                                     |
-|:----------- |:--------:|:--------:|:----------------------------------------------------------------|
-| bundle      | String   | yes      | The resource bundle containing the property to load             |
-| key         | String   | yes      | The key to load from the resource bundle                        |
-| language    | String   | no       | The locale language to use (default to default locale language) |
-| country     | String   | no       | The locale country to use (default to default locale country)   |
-| variant     | String   | no       | The locale variant to use (default to default locale variant)   |
+| Attribute   | Type     | Required | Description                                          |
+|:----------- |:--------:|:--------:|:-----------------------------------------------------|
+| bundle      | String   | yes      | The resource bundle containing the property to load  |
+| key         | String   | yes      | The key to load from the resource bundle             |
+| language    | String   | no       | The locale language to use (default locale language) |
+| country     | String   | no       | The locale country to use (default locale country)   |
+| variant     | String   | no       | The locale variant to use (default locale variant)   |
 
 _Example:_
 ```java
@@ -74,10 +74,10 @@ This annotation can be used to load properties from a database.
 
 Attributes of this annotation are described in the following table:
 
-| Attribute     | Type     | Required | Description                                     |
-|:------------- |:--------:|:--------:|:------------------------------------------------|
+| Attribute     | Type     | Required | Description                                                       |
+|:------------- |:--------:|:--------:|:------------------------------------------------------------------|
 | configuration | String   | yes      | The configuration file containing database connection properties. |
-| key           | String   | yes      | The key to load from the specified column in database table |
+| key           | String   | yes      | The key to load from the specified column in database table       |
 
 The annotation processor of `@DBProperty` will load database connection properties from the file specified in the `configuration` attribute. The following is an example of a configuration file:
 
@@ -130,7 +130,7 @@ Attributes of this annotation are described in the following table:
 
 | Attribute   | Type     | Required | Description                                     |
 |:----------- |:--------:|:--------:|:------------------------------------------------|
-| jar      | String   | yes      | The jar file containing the manifest file to load   |
+| jar      | String   | yes      | The jar file containing the manifest file to load  |
 | header   | String   | yes     | The header to load from the specified manifest file |
 
 _Example:_
