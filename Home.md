@@ -104,11 +104,3 @@ public class Bean {
 ```
 
 As you can see, a lot of boilerplate code is written to load just two properties, convert them to the target field type, etc. Easy Properties takes care of all this boilerplate with a couple of intuitive annotations, which makes your code cleaner, more readable and maintainable.
-
-## Why Easy Properties?
-
-Dependency injection frameworks allow you to inject properties in Java objects and they do it well.
-
-But in order to benefit from this feature, your code should run inside a DI container, or at least, the object in which you are trying to inject properties must be managed by a DI container.
-
-What if your code does **not** run inside a DI container? This is where Easy Properties comes to play, to allow you to benefit from dependency injection **without** requiring your code to run inside a DI container.
