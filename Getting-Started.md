@@ -16,7 +16,7 @@ $>mvn install
 
 ### How to use Easy Properties
 
-Easy Properties is a single jar file with no dependencies. You have to add the jar file `easy-properties-1.2.0.jar` to your application's classpath.
+Easy Properties is a single jar file with no dependencies. You have to add the jar file `easy-properties-1.3.0.jar` to your application's classpath.
 
 If you use maven, you should add the following dependency to your `pom.xml`:
 
@@ -24,13 +24,13 @@ If you use maven, you should add the following dependency to your `pom.xml`:
 <dependency>
     <groupId>io.github.benas</groupId>
     <artifactId>easy-properties</artifactId>
-    <version>1.2.0</version>
+    <version>1.3.0</version>
 </dependency>
 ```
 
 ### Using snapshot version
 
-In order to use snapshot versions, you need to add the following maven repository in your pom.xml:
+In order to use current snapshot version `1.3.1-SNAPSHOT`, you need to add the following maven repository in your pom.xml:
 
 ```xml
 <repository>
