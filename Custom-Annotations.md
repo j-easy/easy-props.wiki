@@ -35,7 +35,7 @@ To register your custom annotation processor within Easy Properties, you can use
 ```java
 //Instantiate a properties injector and register custom annotation processor
 PropertiesInjector propertiesInjector = new PropertiesInjectorBuilder()
-   .registerAnnotationProcessor(MyAnnotation.class, new myAnnotationProcessor())
+   .registerAnnotationProcessor(MyAnnotation.class, myAnnotationProcessor)
    .build();
 ```
 
