@@ -8,3 +8,6 @@
   * [[Hot Reloading|hot-reloading]]
   * [[JMX management|jmx-management]]
   * [[Using Easy Properties in a web environment|using Easy Properties in a web environment]]
+
+* Motivations
+  * [[Comparison with other libraries|comparison-with-other-libraries]]
