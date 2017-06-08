@@ -1,16 +1,16 @@
-## Why Easy Properties?
+## Why Easy Props?
 
 Dependency injection frameworks allow you to inject properties in Java objects and they do it well.
 
 But in order to benefit from this feature, your code should run inside a DI container, or at least, the object in which you are trying to inject properties must be managed by a DI container.
 
-What if your code does **not** run inside a DI container? This is where Easy Properties comes to play, to allow you to benefit from dependency injection **without** requiring your code to run inside a DI container.
+What if your code does **not** run inside a DI container? This is where Easy Props comes to play, to allow you to benefit from dependency injection **without** requiring your code to run inside a DI container.
 
 ## How does it compare to other libraries?
 
-There are many great libraries about Java configuration out there and Easy Properties does **not** compete with them. It is just providing a different approach to handle Java properties in a declarative way.
+There are many great libraries about Java configuration out there and Easy Props does **not** compete with them. It is just providing a different approach to handle Java properties in a declarative way.
 
-[DeltaSpike](https://deltaspike.apache.org) and [CDI extensions](https://github.com/gonmarques/cdi-properties) are out of scope since they are used in managed environments. Easy Properties's goal is to be used in non-managed environments.
+[DeltaSpike](https://deltaspike.apache.org) and [CDI extensions](https://github.com/gonmarques/cdi-properties) are out of scope since they are used in managed environments. Easy Props's goal is to be used in non-managed environments.
 
 #### What about Apache Commons Configuration ?
 
@@ -37,7 +37,7 @@ class Config {
 }
 ```
 
-When your object is looking actively for configuration properties, its design is in contradiction with the [Inversion Of Control](https://en.wikipedia.org/wiki/Inversion_of_control) principle with all known drawbacks of such a design.
+When your object is looking **actively** for configuration properties, its design is in contradiction with the [Inversion Of Control](https://en.wikipedia.org/wiki/Inversion_of_control) principle with all known drawbacks of such a design.
 
 #### What about Confucius ?
 
@@ -70,9 +70,7 @@ The second issue with this approach is that your object is still calling the con
 
 #### What about Apache Tamaya ?
 
-[Tamaya](https://tamaya.incubator.apache.org/documentation.html) is in incubation stage at apache and looks very promising.
-It provides a uniform API and SPI for accessing configuration, regardless if you are running in a Java SE, Java EE or OSGI environment.
-Even though Tamaya has a configuration API like other libraries:
+[Tamaya](https://tamaya.incubator.apache.org/documentation.html) is in incubation stage at apache and looks very promising. It provides a uniform API and SPI for accessing configuration, regardless if you are running in a Java SE, Java EE or OSGI environment. Even though Tamaya has a configuration API like other libraries:
 
 ```java
 Configuration config = ConfigurationProvider.getConfiguration();
@@ -80,7 +78,6 @@ String myKey = config.get("myKey");                         // may return null
 int myLimit = config.getInt("all.size.limit").getAsInt();   // Never returns null
 ```
 
-It is the only library that is comparable to Easy Properties since it is able to inject properties that are declared through annotations.
-See [injection sample](https://github.com/apache/incubator-tamaya/tree/master/examples/5-injection-example/src/main/java/org/apache/tamaya/examples/injection).
+It is the only library that is comparable to Easy Props since it is able to inject properties that are declared through annotations. See [injection sample](https://github.com/apache/incubator-tamaya/tree/master/examples/5-injection-example/src/main/java/org/apache/tamaya/examples/injection).
 
 Apache Tamaya looks promising and we hope it will become a top-level apache project because we believe this is the right way to deal with configuration in Java.
