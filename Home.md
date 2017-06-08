@@ -1,12 +1,12 @@
-## What is Easy Properties?
+## What is Easy Props?
 
-Easy Properties is a library to inject configuration properties in Java objects declaratively using annotations. Let's see a quick example. Suppose you have an object of type `Bean` which should be configured with:
+Easy Props is a library to inject configuration properties in Java objects declaratively using annotations. Let's see a quick example. Suppose you have an object of type `Bean` which should be configured with:
 
 * An Integer property `threshold` from a system property passed to the JVM with `-Dthreshold=100`
 
 * A String property `bean.name` from a properties file named `myProperties.properties`
 
-To load these properties in the `Bean` object using Easy Properties, you annotate fields as follows:
+To load these properties in the `Bean` object using Easy Props, you annotate fields as follows:
 
 ```java
 public class Bean {
@@ -32,7 +32,7 @@ Bean bean = new Bean();
 aNewPropertiesInjector().injectProperties(bean);
 ```
 
-That's it! Easy Properties will:
+That's it! Easy Props will:
 
 * introspect the `Bean` instance looking for fields annotated with `@Property` and `@SystemProperty`
 * convert each property value to the target field's type
@@ -60,7 +60,7 @@ public class Bean {
 
 Now just create your object and it will be configured and ready to use.
 
-**Without** Easy Properties, you would write something like this:
+**Without** Easy Props, you would write something like this:
 
 ```java
 public class Bean {
@@ -103,4 +103,4 @@ public class Bean {
 }
 ```
 
-As you can see, a lot of boilerplate code is written to load just two properties, convert them to the target field type, etc. Easy Properties takes care of all this boilerplate with a couple of intuitive annotations, which makes your code cleaner, more readable and maintainable.
+As you can see, a lot of boilerplate code is written to load just two properties, convert them to the target field type, etc. Easy Props takes care of all this boilerplate with a couple of intuitive annotations, which makes your code cleaner, more readable and maintainable.
