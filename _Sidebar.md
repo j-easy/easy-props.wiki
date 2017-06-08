@@ -8,4 +8,4 @@
   * [[Custom annotations|custom-annotations]]
   * [[Hot Reloading|hot-reloading]]
   * [[JMX management|jmx-management]]
-  * [[Using Easy Properties in a web environment|using Easy Properties in a web environment]]
+  * [[Using Easy Props in a web environment|using Easy Props in a web environment]]
