@@ -14,6 +14,6 @@ public class HotReloadableConfig {
 }
 ```
 
-Easy Properties will register a background (daemon) thread that will reload the configuration periodically. You can specify the period and the time unit in the attributes of `@HotReload` annotation.
+Easy Props will register a background (daemon) thread that will reload the configuration periodically. You can specify the period and the time unit in the attributes of `@HotReload` annotation.
 
 Note: Hot reloading works for every type of injected properties, not only files.
