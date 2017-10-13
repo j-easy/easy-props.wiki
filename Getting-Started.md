@@ -30,7 +30,7 @@ If you use maven, you should add the following dependency to your `pom.xml`:
 
 ### Using snapshot version
 
-In order to use current snapshot version `2.0.1-SNAPSHOT`, you need to add the following maven repository in your pom.xml:
+In order to use current snapshot version `2.1.0-SNAPSHOT`, you need to add the following maven repository in your pom.xml:
 
 ```xml
 <repository>
