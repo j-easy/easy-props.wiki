@@ -24,7 +24,7 @@ If you use maven, you should add the following dependency to your `pom.xml`:
 <dependency>
     <groupId>org.jeasy</groupId>
     <artifactId>easy-props</artifactId>
-    <version>2.0.0</version>
+    <version>2.0.1</version>
 </dependency>
 ```
 
