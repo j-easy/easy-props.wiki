@@ -44,6 +44,25 @@ private String userHome;
 
 In this example, Easy Props will look for the system property `user.home` and set its value to the `userHome` field.
 
+### @EnvironmentVariable
+
+This annotation allows you to inject an environment variable in a field.
+
+The `@EnvironmentVariable` annotation has the following attributes:
+
+| Attribute   | Type     | Required | Description                                     |
+|:----------- |:--------:|:--------:|:------------------------------------------------|
+| value        | String   | yes      | The environment variable to inject in the annotated field |
+| defaultValue | String   | no       | The default value to set in case the environment variable does not exist |
+
+_Example:_
+```java
+@EnvironmentVariable("JAVA_HOME")
+private String javaHome;
+```
+
+In this example, Easy Props will look for the environment variable `JAVA_HOME` and set its value to the `javaHome` field.
+
 ### @I18NProperty
 
 This annotation allows you to inject a property from a java resource bundle for a specified locale.
