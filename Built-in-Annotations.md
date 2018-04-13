@@ -1,6 +1,6 @@
 ### Introduction
 
-Easy Props provides 8 annotations to load configuration properties from a variety of sources. It also allows you to write your own annotations to load properties from a custom location.
+Easy Props provides 9 annotations to load configuration properties from a variety of sources. It also allows you to write your own annotations to load properties from a custom location.
 
 ### @Property
 
