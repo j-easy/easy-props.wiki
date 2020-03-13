@@ -70,7 +70,7 @@ The second issue with this approach is that your object is still calling the con
 
 #### What about Apache Tamaya ?
 
-[Tamaya](https://tamaya.incubator.apache.org/documentation.html) is in incubation stage at apache and looks very promising. It provides a uniform API and SPI for accessing configuration, regardless if you are running in a Java SE, Java EE or OSGI environment. Even though Tamaya has a configuration API like other libraries:
+[Tamaya](https://tamaya.apache.org) is in incubation stage at apache and looks very promising. It provides a uniform API and SPI for accessing configuration, regardless if you are running in a Java SE, Java EE or OSGI environment. Even though Tamaya has a configuration API like other libraries:
 
 ```java
 Configuration config = ConfigurationProvider.getConfiguration();
@@ -78,6 +78,6 @@ String myKey = config.get("myKey");                         // may return null
 int myLimit = config.getInt("all.size.limit").getAsInt();   // Never returns null
 ```
 
-It is the only library that is comparable to Easy Props since it is able to inject properties that are declared through annotations. See [injection sample](https://github.com/apache/incubator-tamaya/tree/master/examples/5-injection-example/src/main/java/org/apache/tamaya/examples/injection).
+It is the only library that is comparable to Easy Props since it is able to inject properties that are declared through annotations. See [injection sample](https://github.com/apache/incubator-tamaya/tree/02c27bb0a1f88a95b0eaa67c43dbbc824c013ca9/examples/5-injection-example/src/main/java/org/apache/tamaya/examples/injection).
 
-Apache Tamaya looks promising and we hope it will become a top-level apache project because we believe this is the right way to deal with configuration in Java.
+Apache Tamaya looks promising and I hope it will become a top-level apache project because I believe this is the right way to deal with configuration in Java.
