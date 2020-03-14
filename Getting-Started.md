@@ -1,6 +1,6 @@
 ### Prerequisite
 
-Easy Props requires a Java 1.7+ runtime.
+Easy Props requires a Java 1.8+ runtime.
 
 ### Build instructions
 
@@ -16,7 +16,7 @@ $>mvn install
 
 ### How to use Easy Props ?
 
-Easy Props is a single jar file with no dependencies. You have to add the jar file `easy-props-2.0.0.jar` to your application's classpath.
+Easy Props is a single jar file with no dependencies. You have to add the jar file `easy-props-3.0.0.jar` to your application's classpath.
 
 If you use maven, you should add the following dependency to your `pom.xml`:
 
@@ -24,13 +24,13 @@ If you use maven, you should add the following dependency to your `pom.xml`:
 <dependency>
     <groupId>org.jeasy</groupId>
     <artifactId>easy-props</artifactId>
-    <version>2.0.1</version>
+    <version>3.0.0</version>
 </dependency>
 ```
 
 ### Using snapshot version
 
-In order to use current snapshot version `2.1.0-SNAPSHOT`, you need to add the following maven repository in your pom.xml:
+In order to use current snapshot version `3.0.1-SNAPSHOT`, you need to add the following maven repository in your pom.xml:
 
 ```xml
 <repository>
