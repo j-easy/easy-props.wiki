@@ -76,3 +76,5 @@ public class MyPage {
 
 }
 ```
+
+NB: Tapestry 5 provides its own [IoC container](https://tapestry.apache.org/ioc.html) so it's probably possible to inject (system) properties or environment variables in tapestry pages. That said, if this is not possible, the sample above shows how to do it with Easy Props.
