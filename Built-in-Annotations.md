@@ -125,7 +125,7 @@ private String name;
 
 In this example, if we use the previous configuration file, Easy Props will look for the key `bean.name` in the key column of the `ApplicationProperties` table defined in `test` database and set its value to the `name` field.
 
-Note that Easy Props **caches** properties loaded from a database for further reuse. If you have more than one field annotated with `@DBProperty` with the same database configuration, Easy Properties will connect **only once** the the specified database.
+Note that Easy Props **caches** properties loaded from a database for further reuse. If you have more than one field annotated with `@DBProperty` with the same database configuration, Easy Props will connect **only once** the the specified database.
 
 ### @JNDIProperty
 
